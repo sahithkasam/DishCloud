@@ -1,0 +1,5 @@
+node_modules/
+backend/db/dishes.db
+frontend/dist/
+.DS_Store
+*.log
